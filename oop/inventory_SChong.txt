@@ -1,0 +1,4 @@
+REFRIGERATOR|13|erre|3|1.0|true|tt|c|1.0
+WASHINGMACHINE|3|ee|3|3.0|true|r|3.0
+TV|999|panasonic|99|10000.0|true|1024|1024|22.0
+WASHINGMACHINE|0|ooppp|1|999.0|true|wer|111.0
